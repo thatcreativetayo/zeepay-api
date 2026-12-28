@@ -445,3 +445,7 @@ ISC
 [⬆ Back to Top](#-zeepay-api)
 
 </div>
+
+## Architecture diagrams
+
+See [docs/architecture-diagrams.md](docs/architecture-diagrams.md) for Mermaid diagrams of the command/query paths and event replay.
